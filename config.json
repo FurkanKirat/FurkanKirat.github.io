@@ -1,0 +1,56 @@
+{
+  "name": "Furkan Kırat",
+  "initials": "FK",
+  "title": "Systems Programmer",
+  "resume": "assets/resume.pdf",
+  "hero": {
+    "greeting": "Hi, I'm",
+    "bio": "From robotics simulation and memory allocators to games on Steam and Google Play — I go deep on whatever the problem needs. CS student at Bilkent University and co-founder of KanKan Games."
+  },
+  "about": {
+    "paragraphs": [
+      "I'm a third-year Computer Science student at Bilkent University focused on systems programming and game engine architecture. I care about software that's fast, correct and maintainable — whether that's an ECS, a memory allocator or a networked game.",
+      "Right now I'm shipping Deepbound, a 2D multiplayer sandbox with a public demo on Steam, and designing KanKan Engine, our C++ engine built through a spec- and test-driven AI agent workflow. This summer I interned at MilSOFT on the autonomous systems team."
+    ]
+  },
+  "skills": [
+    "C++",
+    "C# / Unity",
+    "C",
+    "Rust",
+    "Lua",
+    "ECS & Data-Oriented Design",
+    "Memory Management",
+    "Networking & Multiplayer"
+  ],
+  "contact": {
+    "blurb": "Open to internships, collaborations, and interesting problems. Don't hesitate to reach out.",
+    "links": [
+      {
+        "type": "email",
+        "label": "Mail",
+        "href": "mailto:furkan.kirat01@gmail.com"
+      },
+      {
+        "type": "github",
+        "label": "GitHub",
+        "href": "https://github.com/FurkanKirat"
+      },
+      {
+        "type": "linkedin",
+        "label": "LinkedIn",
+        "href": "https://www.linkedin.com/in/furkankirat"
+      },
+      {
+        "type": "youtube",
+        "label": "YouTube",
+        "href": "https://www.youtube.com/@Furkan-Kirat-dev"
+      },
+      {
+        "type": "website",
+        "label": "KanKan Games",
+        "href": "https://www.kankangames.com"
+      }
+    ]
+  }
+}

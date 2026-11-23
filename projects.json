@@ -1,0 +1,111 @@
+[
+  {
+    "title": "Deepbound",
+    "description": "A 2D multiplayer sandbox game built on a custom ECS engine. Features include P2P networking via Steam and LiteNetLib, procedural world generation, binary serialization for 600k+ tile worlds, and a modular physics pipeline. Free demo out now on Steam; being ported to KanKan Engine.",
+    "tags": [
+      "Game Dev",
+      "Systems",
+      "C#"
+    ],
+    "links": {
+      "github": "https://github.com/FurkanKirat/DeepBound-Engine-Core",
+      "steam": "https://store.steampowered.com/app/4508390/Deepbound"
+    },
+    "badge": "Demo on Steam",
+    "status": "active",
+    "featured": true,
+    "image": "assets/deepbound.jpg"
+  },
+  {
+    "title": "StructForge",
+    "description": "A zero-allocation data structures library for .NET and Unity: AVL tree, sorted collections and a ring buffer 3.5x faster than Queue, with struct enumerators to eliminate GC pressure, SIMD bit counting and cache-friendly grid layouts (45% faster iteration).",
+    "tags": [
+      "Systems",
+      "C#",
+      ".NET"
+    ],
+    "links": {
+      "github": "https://github.com/FurkanKirat/StructForge",
+      "nuget": "https://www.nuget.org/packages/StructForge/",
+      "openupm": "https://openupm.com/packages/com.kankangames.structforge"
+    },
+    "badge": "3k+ NuGet downloads",
+    "status": "active",
+    "featured": true,
+    "image": "assets/struct-forge.png",
+    "imageFit": "contain"
+  },
+  {
+    "title": "KanKan Engine",
+    "description": "A data-oriented 2D/3D game engine in C++20 with an archetype ECS and Lua scripting, where networking, saves, localization, settings and UI are engine services. Server-authoritative co-op with prediction over ENet, Steam and EOS; runs on Windows, Linux, Android, iOS and macOS. I own the spec and architecture; implementation is done by AI agents under a test-driven workflow (determinism, replay and golden-image tests).",
+    "tags": [
+      "Engine",
+      "Systems",
+      "C++",
+      "AI Agents"
+    ],
+    "links": {},
+    "status": "active",
+    "featured": true,
+    "image": "assets/kankan-engine.png"
+  },
+  {
+    "title": "Shadow of Roles",
+    "description": "A role-based social deduction game for Android, inspired by Werewolf and Town of Salem. Players take on hidden roles — Detective, Assassin, Medic — and use logic and deception to survive each round. Published on Google Play; an online multiplayer version is in progress on KanKan Engine.",
+    "tags": [
+      "Game Dev",
+      "Mobile",
+      "C#"
+    ],
+    "links": {
+      "github": "https://github.com/FurkanKirat/shadow-of-roles-universal",
+      "playstore": "https://play.google.com/store/apps/details?id=com.kankangames.shadowofroles"
+    },
+    "status": "complete",
+    "featured": true,
+    "image": "assets/shadow-of-roles.jpg"
+  },
+  {
+    "title": "Arena Allocator",
+    "description": "A header-only linear arena allocator in C++20 with a ~19.4x speedup over new/delete, O(1) bulk deallocation and bitwise alignment. Type-safe New<T> API with perfect forwarding and RAII, shipped as v1.0.0 with unit tests and benchmarks.",
+    "tags": [
+      "Systems",
+      "C++"
+    ],
+    "links": {
+      "github": "https://github.com/FurkanKirat/arena-allocator"
+    },
+    "status": "complete",
+    "featured": false
+  },
+  {
+    "title": "Grepdesk",
+    "description": "A fast file search and file management app for Windows that I use every day: search by name or content, disk usage, and multi-core zip, unzip and copy (zipping 10,000 files: 0.56 s vs 15.59 s in Explorer). I defined the features and benchmarks; the code was written by AI agents.",
+    "tags": [
+      "Tools",
+      "C#",
+      "AI Agents"
+    ],
+    "links": {
+      "github": "https://github.com/FurkanKirat/Grepdesk"
+    },
+    "status": "active",
+    "featured": false,
+    "image": "assets/grepdesk.png"
+  },
+  {
+    "title": "PaperFlow",
+    "description": "A document workflow management system built as a 5-person team project for CS319. Emphasis on requirements engineering — use cases, SRS documentation, and UML diagrams — alongside full software lifecycle practice.",
+    "tags": [
+      "Team",
+      "SE",
+      "Web"
+    ],
+    "links": {
+      "github": "https://github.com/Burak-5/CS319-Team5-Lab-Review-System"
+    },
+    "status": "complete",
+    "featured": false,
+    "image": "assets/paper-flow.png"
+  }
+]
