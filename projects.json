@@ -37,13 +37,8 @@
   },
   {
     "title": "KanKan Engine",
-    "description": "A data-oriented 2D/3D game engine in C++20 with an archetype ECS and Lua scripting, where networking, saves, localization, settings and UI are engine services. Server-authoritative co-op with prediction over ENet, Steam and EOS; runs on Windows, Linux, Android, iOS and macOS. I own the spec and architecture; implementation is done by AI agents under a test-driven workflow (determinism, replay and golden-image tests).",
-    "tags": [
-      "Engine",
-      "Systems",
-      "C++",
-      "AI Agents"
-    ],
+    "description": "A data-oriented 2D/3D game engine in C++20, built to fix what kept breaking in my Unity projects: networking, saves, settings, localization and UI are engine services, so game code stays thin. Archetype ECS, Lua scripting, OpenGL 4.5 / GLES 3.0 (ANGLE) and Jolt physics; runs on Windows, Linux, Android, iOS and macOS. Server-authoritative co-op with client prediction behind one online interface (ENet, Steamworks, EOS), tested in-process against a fake platform. Deepbound and Shadow of Roles are fully ported, and Shadow of Roles got online multiplayer without any game-side netcode. I own the spec and architecture decisions (126 ADRs); AI agents implement them under a test-driven workflow (ASan/UBSan, determinism, replay and golden-image tests).",
+    "tags": ["Engine", "C++", "Networking", "AI Agents"],
     "links": {},
     "status": "active",
     "featured": true,
