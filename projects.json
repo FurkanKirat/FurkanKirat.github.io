@@ -8,7 +8,7 @@
       "C#"
     ],
     "links": {
-      "github": "https://github.com/FurkanKirat/DeepBound-Engine-Core",
+      "github": "https://github.com/FurkanKirat/deepbound-engine-core",
       "steam": "https://store.steampowered.com/app/4508390/Deepbound"
     },
     "badge": "Demo on Steam",
@@ -25,7 +25,7 @@
       ".NET"
     ],
     "links": {
-      "github": "https://github.com/FurkanKirat/StructForge",
+      "github": "https://github.com/FurkanKirat/structforge",
       "nuget": "https://www.nuget.org/packages/StructForge/",
       "openupm": "https://openupm.com/packages/com.kankangames.structforge"
     },
@@ -53,19 +53,20 @@
       "C#"
     ],
     "links": {
-      "github": "https://github.com/FurkanKirat/shadow-of-roles-universal",
+      "github": "https://github.com/KanKanGames/shadow-of-roles-unity",
       "playstore": "https://play.google.com/store/apps/details?id=com.kankangames.shadowofroles"
     },
     "status": "complete",
     "featured": true,
     "image": "assets/shadow-of-roles.jpg"
-  },
-  {
+   },
+   {
     "title": "Arena Allocator",
-    "description": "A header-only linear arena allocator in C++20 with a ~19.4x speedup over new/delete, O(1) bulk deallocation and bitwise alignment. Type-safe New<T> API with perfect forwarding and RAII, shipped as v1.0.0 with unit tests and benchmarks.",
+    "description": "A header-only linear arena allocator in C++20 achieving a ~25.3x speedup over new/delete via O(1) bulk deallocation, marker rollbacks, and bitwise alignment. Features C++20 concept constraints, AddressSanitizer memory poisoning, and cross-platform CI with unit tests and benchmarks.",
     "tags": [
       "Systems",
-      "C++"
+      "C++20",
+      "Memory Management"
     ],
     "links": {
       "github": "https://github.com/FurkanKirat/arena-allocator"
@@ -82,7 +83,7 @@
       "AI Agents"
     ],
     "links": {
-      "github": "https://github.com/FurkanKirat/Grepdesk"
+      "github": "https://github.com/FurkanKirat/grepdesk"
     },
     "status": "active",
     "featured": false,
